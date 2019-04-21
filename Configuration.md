@@ -1,0 +1,1 @@
+Most of the config is, well self explanatory. So you can take a look by your self!
