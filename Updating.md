@@ -4,7 +4,7 @@ First of all, auto config update is planned on the future but I don't know exact
 
 **Config**  
 
-    Key: `HelloWorld`
+    Key: 'HelloWorld'
 
 **New Config**  
 
