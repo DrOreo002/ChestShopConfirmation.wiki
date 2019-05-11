@@ -2,12 +2,12 @@ To update this plugin, you only have to replace the jar and you're good to go. K
 
 First of all, auto config update is planned on the future but I don't know exactly when I can make it. So you have to add manually the things that has been added on the config. For example
 
-**Config**
+**Config**  
 `
 Key: 'HelloWorld'
 `
 
-** New Config**
+** New Config**  
 `
 Key: 'HelloWorld'
 NewKey: 'WorldHello'
