@@ -1,1 +1,1 @@
-Welcome to the ChestShopConfirmation wiki, please refer to the installation tab. There's some must-know information there!
+Welcome to the ChestShopConfirmation wiki, please refer to the installing wiki tab. There's some must-know information there!
