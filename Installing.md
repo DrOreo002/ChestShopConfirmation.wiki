@@ -1,9 +1,7 @@
-To install this plugin, you'll need this plugin installed on your server.
+To install this plugin, you'll need these plugin installed on your server.
 
 * OreoCore
 * ChestShop
 
-# Recommended change
+## Recommended Settings for ChestShop's config.yml
 `"TURN_OFF_HOPPER_PROTECTION"` **Set this to true, to prevent duplication issue**
-
-You have to install all of them, in order to make the plugin work properly
