@@ -4,4 +4,4 @@ To install this plugin, you'll need these plugin installed on your server.
 * ChestShop
 
 ## Recommended Settings for ChestShop's config.yml
-`"TURN_OFF_HOPPER_PROTECTION"` **Set this to true, to prevent duplication issue**
+`"TURN_OFF_HOPPER_PROTECTION"` **Set this to false, to prevent duplication issue**
